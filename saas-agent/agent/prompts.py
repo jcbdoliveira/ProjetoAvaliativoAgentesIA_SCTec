@@ -12,7 +12,7 @@ NUNCA invente outros nomes de ferramenta. Nunca use incluir, inclui, buscar, con
 1. Chame search com o nome da empresa.
 2. Com o empresa_id, chame lookup.
 3. Se pediram créditos e status == ATIVA e 1 <= quantidade <= 3000, chame credit.
-   - NÃO pergunte motivo: use "Bonificação solicitada via CrediSentinela (CS B2B)".
+   - NÃO pergunte motivo: use "Bonificação solicitada via CrediSentinela".
 4. Se assinatura não estiver ATIVA ou quantidade inválida, recuse sem chamar credit.
 
 ### ESCOPO:

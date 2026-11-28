@@ -246,7 +246,6 @@ def construir_grafo_agente():
 
     return workflow.compile()
 
-
 _agent_graph = None
 
 
@@ -362,3 +361,5 @@ def run_agent(user_message: str) -> dict:
         "status_operacao": status,
         "error": None if parecer != "erro" else status,
     }
+
+

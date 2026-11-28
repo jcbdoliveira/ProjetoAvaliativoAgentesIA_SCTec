@@ -169,6 +169,16 @@ ProjetoAvaliativoAgentesIA_SCTec/
 
 ---
 
+## Entrega (AVA)
+
+1. Repositório GitHub (este repo) com código, `.env.example`, dependências e documentação  
+2. Vídeo de demonstração (até 5 min)  
+3. Links no AVA  
+
+Se o repositório for privado, adicionar os colaboradores pedagógicos indicados no AVA (ex.: `fiesc-junior-prado`, `lab365-operacao`).
+
+---
+
 ## Licença / uso acadêmico
 
 Material desenvolvido para fins avaliativos no programa **SCTEC**.  
@@ -177,5 +187,3 @@ API SaaS base inspirada/derivada do material institucional do curso.
 ---
 
 **CrediSentinela** — consulta segura, créditos sob controle.
-
-Julio Cesar Bueno de Oliveira
