@@ -12,6 +12,7 @@
 
 Projeto avaliativo · **SCTEC · CT Aperfeiçoar | Agentes de IA T1**
 
+https://github.com/user-attachments/assets/f3fdc8cb-6414-4e87-b319-72c811fa8e25
 ---
 
 ## Objetivo
