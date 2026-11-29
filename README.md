@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="saas-agent/img/logo_sctecB.png">
+    <source media="(prefers-color-scheme: light)" srcset="saas-agent/img/logo_sctecW.png">
+    <img alt="Logo SCTEC" src="saas-agent/img/logo_sctecW.png" width="200">
+  </picture>
+</p>
+
 # CrediSentinela · Projeto Avaliativo Agentes de IA — SCTEC
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
@@ -155,7 +163,6 @@ ProjetoAvaliativoAgentesIA_SCTec/
 │   ├── requirements.txt
 │   ├── pyproject.toml
 │   └── README.md             # Documentação completa do agente
-├── setup.py
 └── README.md                 # Este arquivo
 ```
 
@@ -169,20 +176,15 @@ ProjetoAvaliativoAgentesIA_SCTec/
 
 ---
 
-## Entrega (AVA)
-
-1. Repositório GitHub (este repo) com código, `.env.example`, dependências e documentação  
-2. Vídeo de demonstração (até 5 min)  
-3. Links no AVA  
-
-Se o repositório for privado, adicionar os colaboradores pedagógicos indicados no AVA (ex.: `fiesc-junior-prado`, `lab365-operacao`).
-
----
-
 ## Licença / uso acadêmico
 
 Material desenvolvido para fins avaliativos no programa **SCTEC**.  
 API SaaS base inspirada/derivada do material institucional do curso.
+
+---
+
+## 🎥 Demonstração
+[Vídeo](https://drive.google.com/file/d/1yXCk89ph0XrK0zawwNRZ_O-fjf6Ru2DG/view?usp=sharing)
 
 ---
 
